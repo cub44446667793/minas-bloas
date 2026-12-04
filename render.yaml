@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: stumblebyte-full-backend
+    runtime: node
+    plan: starter
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: DEFAULT_NICK
+        value: gg./sgbesty
